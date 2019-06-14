@@ -56,8 +56,36 @@ Make sure to import HomePage into routes.js files.
 Now your class will run on the '/' url path (https://url_path/) but nothing show because you have not render component inside the page class.
 
 # Creating component
-//todo
 
+Creating component is some what different from other framework you used.
+In UJS there are not html tags for creating html view, there is only object called Element.you have to call this Element object and pass the view values.
 
+Following example show to hoe to create Div element.
+first of all make sure to import Element from UJS core...
 
+`import {Element} from '../../src/lib_modules/_uraniumview/element`
+
+now create your first div element inside the class.
+
+Element is and object, you can assign it as private variable.
+
+`  public baseElement: Element = new Element({
+         'element': 'div'
+     },this);`
+
+you can see the _this_ keyword pass to Element object.This is very important. this keyword represent current class object.make sure to pass you class scope into created element.
+
+you can put any stranded html inline attributes and their value into this object.
+
+`  public child: Element = new Element({
+         'element': 'div',
+         'class': 'child-first',
+         'innerHTML': '11'
+     },this);`
+
+you can use typescript feature to change element assign variable modifier type as private. in normally we use private modifier if we use this element only inside the class.if you wish to reuse element in your all component its good way to create separate class for public element.
+there is special attribute called _element_, this attribute pass the type of the element to uraniunJS core view.
+you can add any stranded html element like <button>, <div>, <p>
+
+_UJS support every element that modern html tag_
 
