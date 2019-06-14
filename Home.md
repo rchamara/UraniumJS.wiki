@@ -85,7 +85,7 @@ you can put any stranded html inline attributes and their value into this object
 
 you can use typescript feature to change element assign variable modifier type as private. in normally we use private modifier if we use this element only inside the class.if you wish to reuse element in your all component its good way to create separate class for public element.
 there is special attribute called _element_, this attribute pass the type of the element to uraniunJS core view.
-you can add any stranded html element like <button>, <div>, <p>
+you can add any stranded html element like `<button>` `<div>` `<p>`
 
 _UJS support every element that modern html tag_
 
