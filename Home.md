@@ -87,5 +87,25 @@ you can use typescript feature to change element assign variable modifier type a
 there is special attribute called _element_, this attribute pass the type of the element to uraniunJS core view.
 you can add any stranded html element like `<button>` `<div>` `<p>`
 
-_UJS support every element that modern html tag_
+_UJS support every element that modern html support_
+
+now we create two html div tag in here child and baseElement now we need to put that child element inside the baseElement.To do this UJS have glue method.Every element have glue method to take there children.
+
+`this.baseElement.glue(this.child);`
+
+not only one you can put any number of children inside there parent as html tag do.
+
+`this.baseElement.glue(this.child1);
+ this.baseElement.glue(this.child2);`
+
+## decorateHeader method _(deprecated this name will change another to meaning full name or to constructer method, issue is opened in github)_
+
+When router calling this  decorateHeader method automatically calling by UJS, so every glue or appending logic and rendering method should inside this method or link with it.
+
+`decorateHeader() {
+  this.baseElement.glue(this.child1);
+  this.baseElement.glue(this.child2);
+ }`
+
+Now we need to render this one into index.html page. this one is done by UJS render method
 
