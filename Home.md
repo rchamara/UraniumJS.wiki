@@ -43,7 +43,7 @@ So you need to put it in like this,
         super({
 
             '/': HomePage,
-            '/second': SecondPage /** This is line for only understanding no need to add */ 
+            '/second': SecondPage /** This line for only understanding no need to add */ 
 
         });
 
