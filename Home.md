@@ -37,12 +37,18 @@ You need to put HomePage class run in first it all routes it mean `/`
 So you need to put it in like this,
 
 `export class routes extends Routers {`
+
     `constructor() {`
+
         `super({`
+
             `'/': HomePage,`
             `'/second': SecondPage /** This is line for only understanding no need to add */` 
+
         `});`
+
     `}`
+
 `}`
 
 Make sure to import HomePage into routes.js files.
