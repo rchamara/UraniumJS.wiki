@@ -8,4 +8,4 @@ Create html node without html tag Render what exactly need Less time with super 
 
 Hight performance Framework
 
-1.Getting starte
+[Getting starte](https://github.com/rchamara/UraniumJS/wiki/UraniumJS)
