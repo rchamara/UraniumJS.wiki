@@ -6,11 +6,15 @@ UJS is build on Node Package Manger, First you have to install NPM in your local
 
 Go to Github page and clone repository into your local folder.Let's call it project folders.UJS has inbuilt command line interface or you can use yours own local terminal.
 
-Run 
+run following command
+```
+npm install -g
 
-`npm install` 
+``` 
 
-to install all needed packages.
+**Note**
+
+_make sure to install npm module globally for use ujs custom command, or you can use ```npm install``` and make sure to run ```npm link``` after ```npm install``` execute to install all needed packages._
 
 UJS has three main folders. Pages, routes and component,Pages handle all the virtual pages in the your project.Routes handle all the routes.all the component you create in project is inside the component folder.this one allow you to reuse component.
 
