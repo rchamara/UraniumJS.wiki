@@ -43,7 +43,7 @@ In UJS all the pages represent by class.so we can use every type script feature 
 
 Now you have to put this page in route files.routes files tell UJS which class should run in which path.
 
-You need to put HomePage class run in first it all routes it mean ```/```
+You need to put HomePage class run in first it all routes it mean `/`
 
 So you need to put it in like this,
 
