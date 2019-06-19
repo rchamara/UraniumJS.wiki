@@ -47,7 +47,7 @@ You need to put HomePage class run in first it all routes it mean `/`
 
 So you need to put it in like this,
 
-```export class routes extends Routers {
+`export class routes extends Routers {
 
     constructor() {
 
@@ -60,11 +60,11 @@ So you need to put it in like this,
 
     }
 
-}```
+}`
 
 Make sure to import HomePage into routes.js files.
 
-Now your class will run on the ```'/'``` url path (https://url_path/) but nothing show because you have not render component inside the page class.
+Now your class will run on the `'/'` url path (https://url_path/) but nothing show because you have not render component inside the page class.
 
 # Creating component
 
