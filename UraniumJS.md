@@ -14,7 +14,7 @@ npm install -g
 
 **Note**
 
-_make sure to install npm module globally for use ujs custom command, or you can use ```npm install``` and make sure to run ```npm link``` after ```npm install``` execute to install all needed packages._
+_make sure to install npm module globally for use ujs custom command and make sure to run ```npm link``` after ```npm install -g``` execute._
 
 UJS has three main folders. Pages, routes and component,Pages handle all the virtual pages in the your project.Routes handle all the routes.all the component you create in project is inside the component folder.this one allow you to reuse component.
 
