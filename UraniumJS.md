@@ -8,13 +8,13 @@ Go to Github page and clone repository into your local folder.Let's call it proj
 
 run following command
 ```
-npm install -g
+npm run install
 
 ``` 
 
 **Note**
 
-_make sure to install npm module globally for use ujs custom command and make sure to run ```npm link``` after ```npm install -g``` execute._
+**_if you used `npm install` or `npm install -g` make sure to run `npm link`._**
 
 UJS has three main folders. Pages, routes and component,Pages handle all the virtual pages in the your project.Routes handle all the routes.all the component you create in project is inside the component folder.this one allow you to reuse component.
 
