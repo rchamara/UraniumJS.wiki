@@ -8,7 +8,7 @@ Go to Github page and clone repository into your local folder.Let's call it proj
 
 run following command
 ```
-npm run install
+npm run ujs_install
 
 ``` 
 
