@@ -41,6 +41,18 @@ Finally, we come to routes modules. Routes is very simple modules. Yes, its repr
 
 Now you have some idea about what is the RPC mean.in the rest of the documentation, we will create pages, components and pass these components into pages and connect those pages with routes. let's get started,
 
+Before creating Pages you have to get an idea of Element in Uranium Js. If you already have a good idea it's better to skip this section and move into Creating Pages section. if you have not strongly recommended to read this section carefully.
+
+Element in Uranium Js
+
+Creating Pages
+
+Pages module is located inside the controllers folder not only Pages others modules also places in the controllers folder. when the user run ujs init command controllers folder is created with these three modules.
+if you are not familiar with this command go to the beginning of this documentation. it describes how to use this command.
+
+the single page is represented as one single typescript files in the Uranium Js. so create new typescript file inside the Pages modules. lets we called it LandingPage.ts. As we
+
+
 
 
 
