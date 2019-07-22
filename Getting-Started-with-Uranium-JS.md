@@ -18,6 +18,30 @@ Uranium Js using browserify for the bundle all dependencies in the project and u
 
 this will run gulp js stream building and bundle all dependencies into dist folder. gulp js stream building system bundle update bundle.js file inside the dist folder automatically every time the user updates the project.
 
+Uranium Js Under the hood
+
+As we said Uranium Js has  RPC architecture. All the business logic are playing around this. Uranium Js has three main modules Routes, Pages and Components.lets go one by one. before the start with Routes we will explain what is the Pages is
+
+What is Pages,
+
+Web applications are a collection of multiple web pages.in the early, we have to create every single web pages individually, but in the SPA, the Single Page Application comes into drama everything has been changed. SPAs are reduced the DOM read. it means cost-effective.but the user sides it's complex to develop SPA. Uranium Js is also a Single Page Application. But it gives the user a very simple mechanism to create pages with the Pages Module. Pages module is just folder in Uranium Js. Every single page in the web application is created here. this is the explanation of Pages modules in Uranium Js. We will describe creating Pages in Uranium js with examples in the rest of the documentation.
+
+What are Components,
+
+Now you know what is the Pages modules in Uranium Js. and now we describe the Components module in Uranium Js.
+you know the Pages modules hold all pages in web application. but in the Uranium Js Page files in the Pages folder are hold the only structure of the page. what does that mean? it means page files in Pages modules are a blueprint of the web page. there are not UI nodes [the HTML nodes] in these pages files. it only says this is how my pages should like. where is the UI nodes? yes, all UI nodes like HTML nodes are placed in components modules.
+
+Imagine your web page has Navigation Bar with several buttons, this collection of nodes we called it a component. Every component in the application is created inside the components module. Components modules is a folder like Pages modules. we create components inside the components module and pass those components to pages.
+This structure allows the user to control all components in one place. Not only that it increases reusability.
+imagine user create multiple pages web application with same Header and Footer, the user only has to create two components for two both header and footer and place that into all pages.
+
+What are Routes
+
+Finally, we come to routes modules. Routes is very simple modules. Yes, its representation as a folder like other modules and also one single file called routes.ts that place inside the routes folder. routes modules is used to say which pages should render in which path to Uranium js core.
+
+Now you have some idea about what is the RPC mean.in the rest of the documentation, we will create pages, components and pass these components into pages and connect those pages with routes. let's get started,
+
+
 
 
 
